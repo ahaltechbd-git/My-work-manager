@@ -91,7 +91,7 @@ export function tryShowLocalNotification(title: string, body: string): boolean {
   }
   if (Notification.permission === 'granted') {
     try {
-      new Notification(title, { body, icon: '/pwa-192x192.png' });
+      new Notification(title, { body, icon: `${import.meta.env.BASE_URL}pwa-192x192.png` });
       return true;
     } catch {
       return false;
